@@ -1,0 +1,17 @@
+cauchy gyök
+
+dalembert
+
+cauchy-hadamard
+
+leibniz
+
+téglányszorzat konvergencia
+
+hatványsor konvergencia
+
+fv határérték egyértelműsége
+
+átviteli elv
+
+összetett fv folytonossága
